@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My profile</title>
+    <style>
+    table, th, td {
+      border: 1px solid #ccc;
+      border-collapse: collapse; /* 테두리 한 줄로 합치기 */
+    }
+    th, td {
+      padding: 8px;
+    }
+  </style>
+</head>
+<body>
+    <header>
+    <h1>이정웅 (Jungwoong Lee)</h1>
+    </header>
+    <main>
+    <h3>안녕하세요 ! 성장을 즐기는 예비 개발자 <b>이정웅</b>입니다<br>
+    <em>"배움에는 끝이 없다"</em>는 말을 좋아합니다.</h3>
+    </main>
+    <div>
+        <header></header>
+        <h2>🦴보유 기술 (Skills)</h2>
+        </header>
+        <main>
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+        </ul>
+        </main>
+            <hr>
+    </div>
+    <div>
+        <header>
+        <h2>🎈시간표 (Schedule)</h2>
+        </header>
+        <main>
+        <table>
+            <caption>2025년 1학기 시간표</caption>
+            <thead>
+                <tr>
+                    <th>시간</th>
+                    <th>월요일</th>
+                    <th>수요일</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <th>1교시</th>
+                    <th>웹 프로그래밍 기초</th>
+                    <th rowspan="2">자료구조</th>
+                </tr>
+                <tr>
+                    <th>2교시</th>
+                    <th>웹 프로그래밍 기초</th>
+                </tr>
+            </tbody>
+        </table>
+        </main>
+    </div>
+
+    <div>
+        <header>
+        <h2>🎁좋아하는 사진</h2>
+        </header>
+        <main>
+        <img src="dog.jpeg" alt="dog" width="400" height="300">
+        <figcaption>제가 가장 좋아하는 강아지 입니다.</figcaption>
+        </main>
+    </div>
+
+    <div>
+        <header>
+        <h2>🎧좋아하는 음악</h2>
+        </header>
+        <main>
+        <audio src="AnyConv.com__videoplayback.mp3" controls></audio>
+        </main>
+    </div>
+        <hr>
+    <div>
+        <header>
+        <h2>🔗관련 링크 (Links)</h2>
+        </header>
+        <main>
+        <h5>저의 포트폴리오를 더 보고 싶다면 <a href="https://github.com/danmaril/danmaril.git" target="_blank">제 깃허브</a>를 방문해주세요.</h5>
+        </main>
+    </div>
+
+    <div>
+        <header>
+        <h2>방명록 (Guestbook)</h2>
+        </header>
+        <main>
+        <form action="#" method="post"></form>
+        <fieldset>
+            <legend id="guestbook">방명록 남기기</legend>
+            <div>
+                <label for="name">이름 : </label>
+                <input type="text" placeholder="성함을 적어주세요">
+            </div>
+            <div>
+                <label for="memo">내용 : </label>
+                <textarea name="memo" id="memo" cols="23" rows="5" placeholder="자유롭게 작성해주세요"></textarea>
+            </div>
+
+            <div>
+                <button type="submit">남기기</button>
+            </div>
+        </fieldset>
+        </main>
+    </div>
+     <footer>
+        Copyright 2025. Jungwoong Lee. All rights reserved.
+    </footer>
+</body>
+</html>
